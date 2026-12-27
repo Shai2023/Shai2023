@@ -1,0 +1,7 @@
+numpy
+opencv-python
+joblib
+imutils
+scikit-image
+Flask
+torch
