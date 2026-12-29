@@ -23,7 +23,7 @@ Next-day rainfall prediction for Taif, Saudi Arabia, using ERA5-Land climate dat
 
 **Tools:** Python · Pandas · NumPy · Scikit-learn
 
-### DroneDiscover
+### [DroneDiscover](https://github.com/Shai2023/DroneDiscover)
 **Collaborative university project · Computer Vision**
 
 A team project exploring drone-assisted urban monitoring through image processing and object-detection experiments.
