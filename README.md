@@ -2,9 +2,9 @@
 
 # Shaimaa Alzahrani
 
-### Computer Engineer · Data Science & AI
+**Computer Engineer · Data Science & AI**
 
-Building practical solutions through data, machine learning, and software.
+Interested in machine learning, data analysis, and building practical software solutions.
 
 </div>
 
@@ -12,55 +12,51 @@ Building practical solutions through data, machine learning, and software.
 
 ## About
 
-Computer Engineering graduate and Master's student in Data Science, interested in artificial intelligence, machine learning, data analysis, and software development.
+Computer Engineering graduate and Master's student in Data Science. I enjoy exploring real-world problems through data, machine learning, computer vision, and software development.
 
-I enjoy turning real-world questions into practical, data-driven projects — from predictive modeling to computer vision and database design.
+## Featured Projects
 
-## Selected Projects
+### [Taif Rainfall Prediction](https://github.com/Shai2023/Taif-Rainfall-Prediction)
+**Individual research project · Machine Learning · Time-Series Regression**
 
-### 1. [Taif Rainfall Prediction](projects/taif-rainfall-prediction)
-**Individual research project · Time-series regression**
+Next-day rainfall prediction for Taif, Saudi Arabia, using ERA5-Land climate data (2000–2025). The project covers data preparation, exploratory analysis, feature engineering, model development, and evaluation.
 
-Forecasting next-day rainfall near Taif using ERA5-Land climate data and machine-learning models.
+**Tools:** Python · Pandas · NumPy · Scikit-learn
 
-**Technologies:** Python · Pandas · NumPy · Scikit-learn
+### DroneDiscover
+**Collaborative university project · Computer Vision**
 
-### 2. [DroneDiscover](projects/drone-discover)
-**Collaborative university project · Computer vision**
+A team project exploring drone-assisted urban monitoring through image processing and object-detection experiments.
 
-Exploring drone-assisted urban monitoring through image processing and object-detection experiments.
+**Tools:** Python · OpenCV · PyTorch · YOLO · Flask
 
-**Technologies:** Python · OpenCV · PyTorch · YOLO · Flask
+### SHAMS Coffee Beans Store
+**Collaborative university project · Database Design**
 
-### 3. [SHAMS Coffee Beans Store](projects/shams-coffee-store)
-**Collaborative university project · Database design**
+Designed the ER diagram and relational database schema, implemented the database tables and relationships, and developed SQL queries for a coffee-store management system.
 
-Designed the ER diagram and relational database schema, and developed SQL queries for a coffee-store management system.
+**Tools:** MySQL · SQL · PHP · Database Design
 
-**Technologies:** MySQL · SQL · PHP · Database Design
+### Water Quality Prediction
+**Research project · Classification**
 
-### 4. [Water Quality Prediction](projects/water-quality-prediction)
-**Collaborative research project · Classification**
+A comparison of Neural Network and Support Vector Machine models for drinking-water potability classification.
 
-Comparing neural-network and Support Vector Machine approaches for drinking-water potability classification.
+**Tools:** Python · TensorFlow/Keras · Scikit-learn
 
-**Technologies:** Python · TensorFlow/Keras · Scikit-learn · SVM
+### 4×4 Keypad Decoder
+**Digital Design · FPGA**
 
-### 5. [4×4 Keypad Decoder](projects/4x4-keypad-decoder)
-**Digital design project · FPGA**
+A VHDL-based keypad decoder supported by a testbench and FPGA pin constraints.
 
-A VHDL-based keypad decoder with a testbench and FPGA pin constraints.
-
-**Technologies:** VHDL · Xilinx ISE · FPGA
+**Tools:** VHDL · Xilinx ISE · FPGA
 
 ## Technical Skills
 
-| Area | Skills |
-|---|---|
-| Programming | Python, Java, C++, SQL, PHP |
-| Data & AI | Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Machine Learning |
-| Web Development | ASP.NET, HTML, CSS, JavaScript |
-| Tools | Git, GitHub, MySQL, SQL Server, Power BI, Visual Studio |
+- **Programming:** Python, Java, C++, SQL, PHP
+- **Data & AI:** Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Machine Learning
+- **Web:** ASP.NET, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, MySQL, SQL Server, Power BI, Visual Studio
 
 ---
 
